@@ -1,7 +1,7 @@
 {
-  "version": "2.0.5",
-  "download_url": "https://github.com/mohammadirfankhan778866-source/Minecraft-Downloader/releases/download/v2.0.5/MinecraftDownloader_Setup_v2.0.5.exe",
-  "sha256": "248169bb2f0835a0e1c11a2ea7a6c87da4d4f4581c1ee3220808fa9559d84a4d",
+  "version": "2.0.6",
+  "download_url": "https://github.com/mohammadirfankhan778866-source/Minecraft-Downloader/releases/download/v2.0.6/MinecraftDownloader_Setup_v2.0.6.exe",
+  "sha256": "562502da6a0f00dfd275e79cf8b098e9dd625053280c5cfc389c35f0834ff639",
   "mandatory": false,
-  "release_notes": "v2.0.5 Update:\n- 🌅 Dedicated Shaderpacks & Resource Packs Hub: Switch cleanly between Shaderpacks, Resource Packs, and Mods with contextual quick chips, smart loader filtering, and live Spotlight preview\n- 🎯 Interactive Install Destination Picker: After downloading any shaderpack, resource pack, or mod, choose exact install folder or file location, rename file, or pick from auto-detected Minecraft locations\n- ⚡ Fixed Auto-Updater & Menu Button: Fixed startup/manual update layout crash so the Update dialog pops up on launch and the Update button renders cleanly inside the left sidebar menu\n- 🛡 Hardened Update Integrity: Added download completeness check before SHA-256 verification and automatic startup retry"
+  "release_notes": "v2.0.6 Update:\n- ✨ Crystal-Transparent Frosted Glass UI: Re-engineered all blur panels with airy crystal transparency (`alpha 78-92`), soft GaussianBlur(5) depth, multi-stop specular glass sheen, and crisp frost rim borders so the background wallpaper glows beautifully behind every card\n- 🫧 Translucent Glass Controls: Upgraded sidebar pills, dropdowns, toggle pills, spinbox, and progress track to blend seamlessly with the glass backdrop\n- 🌅 Shaderpacks & Resource Packs Hub + Destination Picker: Browse Shaders, Resource Packs, and Mods and select exact install folder after every download\n- ⚡ Reliable Auto-Updater & Menu Button: Fixed startup/manual update positioning and download completeness verification"
 }
