@@ -1,6 +1,7 @@
 {
   "version": "2.0.5",
-  "release_notes": "• Added interactive Snapshots toggle button to Card 1\n• Full support for downloading the latest snapshot and historical snapshots/pre-releases\n• Automatic destination folder naming for snapshot builds\n• Real-time logging feedback on snapshot availability\n• Embedded Windows PE version 2.0.4 metadata with clean antivirus verification",
-  "download_url": "https://github.com/mohammadirfankhan778866-source/Minecraft-Downloader/releases/download/v2.0.4/MinecraftDownloader_Setup_v2.0.4.exe",
-  "sha256": "323bacbab47f4b1b910ef4b689d57907aa0ea0cd068381d93aac369f84d473c6"
+  "download_url": "https://github.com/mohammadirfankhan778866-source/Minecraft-Downloader/releases/download/v2.0.5/MinecraftDownloader_Setup_v2.0.5.exe",
+  "sha256": "248169bb2f0835a0e1c11a2ea7a6c87da4d4f4581c1ee3220808fa9559d84a4d",
+  "mandatory": false,
+  "release_notes": "v2.0.5 Update:\n- 🌅 Dedicated Shaderpacks & Resource Packs Hub: Switch cleanly between Shaderpacks, Resource Packs, and Mods with contextual quick chips, smart loader filtering, and live Spotlight preview\n- 🎯 Interactive Install Destination Picker: After downloading any shaderpack, resource pack, or mod, choose exact install folder or file location, rename file, or pick from auto-detected Minecraft locations\n- ⚡ Fixed Auto-Updater & Menu Button: Fixed startup/manual update layout crash so the Update dialog pops up on launch and the Update button renders cleanly inside the left sidebar menu\n- 🛡 Hardened Update Integrity: Added download completeness check before SHA-256 verification and automatic startup retry"
 }
