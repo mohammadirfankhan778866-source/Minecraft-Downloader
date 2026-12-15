@@ -1,5 +1,5 @@
 {
-  "version": "2.0.4",
+  "version": "2.0.5",
   "release_notes": "• Added interactive Snapshots toggle button to Card 1\n• Full support for downloading the latest snapshot and historical snapshots/pre-releases\n• Automatic destination folder naming for snapshot builds\n• Real-time logging feedback on snapshot availability\n• Embedded Windows PE version 2.0.4 metadata with clean antivirus verification",
   "download_url": "https://github.com/mohammadirfankhan778866-source/Minecraft-Downloader/releases/download/v2.0.4/MinecraftDownloader_Setup_v2.0.4.exe",
   "sha256": "323bacbab47f4b1b910ef4b689d57907aa0ea0cd068381d93aac369f84d473c6"
